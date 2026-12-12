@@ -1,0 +1,28 @@
+[
+    {
+        "name": "W\u00fcrzburg",
+        "local_names": {
+            "lt": "Viurcburgas",
+            "ru": "\u0412\u044e\u0440\u0446\u0431\u0443\u0440\u0433",
+            "fr": "Wurtzbourg",
+            "hu": "W\u00fcrzburg",
+            "pt": "Wurtzburgo",
+            "de": "W\u00fcrzburg",
+            "he": "\u05d5\u05d9\u05e8\u05e6\u05d1\u05d5\u05e8\u05d2",
+            "la": "Herbipolis",
+            "el": "\u0392\u03cd\u03c1\u03c4\u03c3\u03bc\u03c0\u03bf\u03c5\u03c1\u03b3\u03ba",
+            "ar": "\u0641\u0648\u0631\u062a\u0633\u0628\u0648\u0631\u063a",
+            "cs": "W\u00fcrzburg",
+            "sr": "\u0412\u0438\u0440\u0446\u0431\u0443\u0440\u0433",
+            "ko": "\ubdd4\ub974\uce20\ubd80\ub974\ud06c",
+            "es": "Wurzburgo",
+            "ml": "\u0d35\u0d42\u0d7c\u0d38\u0d4d\u0d2c\u0d7c\u0d17\u0d4d",
+            "ja": "\u30f4\u30e5\u30eb\u30c4\u30d6\u30eb\u30af",
+            "bg": "\u0412\u044e\u0440\u0446\u0431\u0443\u0440\u0433"
+        },
+        "lat": 49.7933723,
+        "lon": 9.9309779,
+        "country": "DE",
+        "state": "Bavaria"
+    }
+]
